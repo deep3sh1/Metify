@@ -25,13 +25,6 @@ export default function LandingPage() {
         </h4>
 
         <div className="d-flex gap-4 align-items-center text-light">
-          <span
-            role="button"
-            className="fw-semibold"
-            onClick={() => router("/aljk23")}
-          >
-            Join as Guest
-          </span>
 
           <span
             role="button"
